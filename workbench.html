@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#123f38" />
+    <meta
+      name="description"
+      content="岁忆工坊完整后台公开演示：人物、采访、人生资料、记忆档案、写书、影像与平台概况。"
+    />
+    <title>岁忆工坊 · 完整后台演示｜钱米 AI 精英大师班</title>
+    <link rel="stylesheet" href="workbench.css?v=20261223a" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="wb-brand" href="index.html">
+        <span>忆</span>
+        <div>
+          <strong>岁忆工坊</strong>
+          <small>钱米 AI 精英大师班</small>
+        </div>
+      </a>
+      <div class="environment-badge">公开后台演示 · 只读快照</div>
+      <nav class="side-nav" aria-label="后台模块">
+        <button class="active" type="button" data-view="overview">
+          <i>总</i>
+          <span>项目总览</span>
+        </button>
+        <button type="button" data-view="people">
+          <i>家</i>
+          <span>人物与家人</span>
+        </button>
+        <button type="button" data-view="interview">
+          <i>访</i>
+          <span>AI 采访</span>
+        </button>
+        <button type="button" data-view="memory">
+          <i>忆</i>
+          <span>记忆档案</span>
+        </button>
+        <button type="button" data-view="books">
+          <i>书</i>
+          <span>写书</span>
+        </button>
+        <button type="button" data-view="studio">
+          <i>影</i>
+          <span>影像制作</span>
+        </button>
+        <button type="button" data-view="platform">
+          <i>管</i>
+          <span>平台概况</span>
+        </button>
+      </nav>
+      <div class="sidebar-bottom">
+        <a href="index.html">
+          <span>返回对外体验站</span>
+          <b>→</b>
+        </a>
+        <small>本页面不包含真实用户、密钥或付费操作。</small>
+      </div>
+    </aside>
+
+    <div class="workbench-shell">
+      <header class="wb-topbar">
+        <div>
+          <span class="topbar-kicker">公开演示环境</span>
+          <h1 id="view-title">项目总览</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="account-chip"><i>梁</i> 秋英阿姨示范项目</span>
+          <a class="outline-button" href="index.html">对外体验页</a>
+        </div>
+      </header>
+
+      <main class="wb-main">
+        <section class="wb-view active" id="view-overview" data-view-panel="overview">
+          <div class="overview-hero">
+            <div>
+              <span class="eyebrow">示范项目 Dashboard</span>
+              <h2>秋英阿姨的一生，已经整理成一套完整成果</h2>
+              <p>
+                从 38 轮采访到 67 项资料、17 章长篇书稿、翻页成书和六段人物影像。
+                这是一个可浏览全流程结果的后台界面快照。
+              </p>
+            </div>
+            <div class="snapshot-stamp">
+              <strong>数据快照</strong>
+              <span>2026-12-23</span>
+              <small>课堂原创合成人物</small>
+            </div>
+          </div>
+
+          <div class="metric-grid" id="overview-metrics"></div>
+
+          <div class="overview-columns">
+            <article class="wb-panel">
+              <header class="panel-header">
+                <div>
+                  <span class="eyebrow">内容链路</span>
+                  <h3>从一句原话到最终作品</h3>
+                </div>
+                <span class="status-pill success">全流程已完成</span>
+              </header>
+              <ol class="flow-list">
+                <li><span>01</span><div><strong>人物建档</strong><small>姓名、出生、身份与讲述边界</small></div><b>67 / 67</b></li>
+                <li><span>02</span><div><strong>AI 采访</strong><small>一问一答，共 38 轮长篇讲述</small></div><b>38 轮</b></li>
+                <li><span>03</span><div><strong>记忆整理</strong><small>人物、关系、时间线与回忆文件</small></div><b>80+ 条</b></li>
+                <li><span>04</span><div><strong>长篇写书</strong><small>17 章完整正文，可阅读、可导出</small></div><b>77,801 字</b></li>
+                <li><span>05</span><div><strong>影像改编</strong><small>六场剧本、分镜提示词与人物成片</small></div><b>6 / 6</b></li>
+              </ol>
+            </article>
+
+            <article class="wb-panel">
+              <header class="panel-header">
+                <div>
+                  <span class="eyebrow">当前状态</span>
+                  <h3>成果完成情况</h3>
+                </div>
+              </header>
+              <div class="progress-list" id="overview-progress"></div>
+              <div class="demo-disclaimer">
+                <strong>演示边界</strong>
+                <p>
+                  本页面用于查看完整后台结构和已制作内容。所有按钮为只读浏览，
+                  不连接付费模型，不写入数据库，也不展示真实账号。
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="wb-view" id="view-people" data-view-panel="people">
+          <div class="view-heading">
+            <div>
+              <span class="eyebrow">家人 / 人物档案</span>
+              <h2>我的家人</h2>
+              <p>人物档案是采访、记忆、书稿和影像之间共同的起点。</p>
+            </div>
+            <span class="read-only-tag">公开演示 · 只读</span>
+          </div>
+          <div class="people-dashboard">
+            <article class="person-profile-large">
+              <img src="assets/image-01.jpg" alt="梁秋英" />
+              <div class="person-profile-info">
+                <span class="eyebrow">人物档案 · 已完整录入</span>
+                <h3>秋英阿姨</h3>
+                <p id="wb-person-summary"></p>
+                <div class="person-tags">
+                  <span>课堂合成人物</span>
+                  <span>口述史讲述者</span>
+                  <span>社区维修志愿者</span>
+                </div>
+              </div>
+            </article>
+            <article class="wb-panel">
+              <header class="panel-header">
+                <div>
+                  <span class="eyebrow">基础资料</span>
+                  <h3>67 / 67 项已处理</h3>
+                </div>
+              </header>
+              <div class="profile-facts" id="wb-person-facts"></div>
+              <div class="completion-bar"><span style="width: 100%"></span></div>
+              <p class="panel-note">人生资料覆盖与完整程度：100%</p>
+            </article>
+          </div>
+          <article class="wb-panel category-panel">
+            <header class="panel-header">
+              <div>
+                <span class="eyebrow">人生资料表</span>
+                <h3>12 类资料全部分组</h3>
+              </div>
+            </header>
+            <div class="category-grid" id="wb-profile-categories"></div>
+          </article>
+        </section>
+
+        <section class="wb-view" id="view-interview" data-view-panel="interview">
+          <div class="view-heading">
+            <div>
+              <span class="eyebrow">采访工作台</span>
+              <h2>人生采访</h2>
+              <p>左边是完整问答，右边是同步沉淀的人生资料与收藏素材。</p>
+            </div>
+            <span class="read-only-tag">38 次回答 · 67 / 67 项资料</span>
+          </div>
+          <div class="interview-dashboard">
+            <article class="wb-panel interview-archive">
+              <header class="panel-header">
+                <div>
+                  <span class="eyebrow">对话记录</span>
+                  <h3>完整 38 轮访谈</h3>
+                </div>
+                <select id="wb-interview-select" aria-label="选择采访主题"></select>
+              </header>
+              <div class="archive-transcript" id="wb-interview-transcript"></div>
+            </article>
+            <aside class="interview-side">
+              <article class="wb-panel summary-panel">
+                <span class="eyebrow">人生资料</span>
+                <strong class="summary-number">67</strong>
+                <span>/ 67 项已处理</span>
+                <h3>资料已保存</h3>
+                <p>姓名、家庭、求学、工作、婚姻、下岗、母女、社区与未竟心愿均已整理。</p>
+              </article>
+              <article class="wb-panel file-panel">
+                <span class="eyebrow">素材库</span>
+                <h3>8 张人物图片 · 6 段视频</h3>
+                <div class="mini-media-grid" id="wb-mini-media"></div>
+              </article>
+            </aside>
+          </div>
+        </section>
+
+        <section class="wb-view" id="view-memory" data-view-panel="memory">
+          <div class="view-heading">
+            <div>
+              <span class="eyebrow">记忆档案</span>
+              <h2>人物、关系、事件与来源</h2>
+              <p>点选人物脑图，可以看到这个人物、地点或物件为什么和讲述者相连。</p>
+            </div>
+            <span class="read-only-tag">全中文可读档案</span>
+          </div>
+          <div class="memory-dashboard">
+            <article class="wb-panel wb-relation-panel">
+              <header class="panel-header">
+                <div>
+                  <span class="eyebrow">人物关系脑图</span>
+                  <h3>秋英阿姨的关系网络</h3>
+                </div>
+              </header>
+              <div class="wb-relation-map" id="wb-relation-map"></div>
+              <div class="wb-node-detail" id="wb-node-detail"></div>
+            </article>
+            <article class="wb-panel timeline-panel">
+              <header class="panel-header">
+                <div>
+                  <span class="eyebrow">人生时间线</span>
+                  <h3>1968—2026</h3>
+                </div>
+              </header>
+              <div class="wb-timeline" id="wb-timeline"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="wb-view" id="view-books" data-view-panel="books">
+          <div class="view-heading">
+            <div>
+              <span class="eyebrow">写书工作台</span>
+              <h2>《工牌上的名字》</h2>
+              <p>17 / 17 章已成稿，正文共 77,801 字。所有章节都可以在后台直接打开查看。</p>
+            </div>
+            <span class="read-only-tag">长篇教学版 · 100%</span>
+          </div>
+          <div class="book-progress-card">
+            <div>
+              <strong>长篇教学版 · 77,801 / 50,000 字</strong>
+              <span>全书已达到验收字数 · 17 / 17 章完成</span>
+            </div>
+            <b>100%</b>
+            <div class="completion-bar"><span style="width: 100%"></span></div>
+          </div>
+          <div class="wb-book-layout">
+            <aside class="wb-panel wb-book-sidebar">
+              <header class="panel-header">
+                <div>
+                  <span class="eyebrow">章节目录</span>
+                  <h3>17 章完整书稿</h3>
+                </div>
+              </header>
+              <div class="wb-chapter-list" id="wb-chapter-list"></div>
+            </aside>
+            <article class="wb-panel wb-book-page">
+              <header>
+                <span id="wb-chapter-number">第 1 章</span>
+                <h2 id="wb-chapter-title"></h2>
+                <p id="wb-chapter-meta"></p>
+              </header>
+              <div class="wb-book-body" id="wb-book-body"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="wb-view" id="view-studio" data-view-panel="studio">
+          <div class="view-heading">
+            <div>
+              <span class="eyebrow">影像制作</span>
+              <h2>剧本、分镜与人物成片</h2>
+              <p>选择一个场景，查看已经制作的人物影像、画面叙述和视频模型提示词。</p>
+            </div>
+            <span class="read-only-tag">6 个场景 · 6 段视频</span>
+          </div>
+          <div class="studio-dashboard">
+            <aside class="wb-panel studio-scenes">
+              <header class="panel-header">
+                <div>
+                  <span class="eyebrow">剧本场景</span>
+                  <h3>6 场人物影像</h3>
+                </div>
+              </header>
+              <div id="wb-scene-list"></div>
+            </aside>
+            <div class="studio-content">
+              <article class="wb-panel studio-video-panel">
+                <video id="wb-scene-video" controls playsinline preload="metadata"></video>
+                <div class="scene-caption">
+                  <span class="eyebrow" id="wb-scene-index">片段 01</span>
+                  <h2 id="wb-scene-title"></h2>
+                  <p id="wb-scene-narration"></p>
+                </div>
+              </article>
+              <article class="wb-panel studio-script-panel">
+                <div class="source-chain-compact">
+                  <span>采访原话</span><i>→</i><span>人生资料</span><i>→</i>
+                  <span>书稿章节</span><i>→</i><span>剧本改编</span><i>→</i>
+                  <span>分镜镜头</span><i>→</i><span>参考素材</span>
+                </div>
+                <section>
+                  <span class="eyebrow">旁白与字幕</span>
+                  <p id="wb-scene-subtitle"></p>
+                </section>
+                <section class="prompt-box">
+                  <span class="eyebrow">视频模型提示词</span>
+                  <code id="wb-scene-prompt"></code>
+                </section>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="wb-view" id="view-platform" data-view-panel="platform">
+          <div class="view-heading">
+            <div>
+              <span class="eyebrow">平台概况</span>
+              <h2>示范项目与系统状态</h2>
+              <p>这里展示完整后台的账号、内容规模和系统运行概况；公开演示不提供真实管理操作。</p>
+            </div>
+            <span class="read-only-tag">只读演示环境</span>
+          </div>
+          <div class="platform-grid">
+            <article class="wb-panel">
+              <span class="eyebrow">账号与空间</span>
+              <h3>1 个教学示范空间</h3>
+              <dl class="status-list">
+                <div><dt>空间名称</dt><dd>钱米 AI 精英大师班</dd></div>
+                <div><dt>体验人物</dt><dd>梁秋英（合成人物）</dd></div>
+                <div><dt>当前角色</dt><dd>公开只读访客</dd></div>
+                <div><dt>真实数据隔离</dt><dd>未接入生产账号</dd></div>
+              </dl>
+            </article>
+            <article class="wb-panel">
+              <span class="eyebrow">内容资产</span>
+              <h3>完整教学成果包</h3>
+              <dl class="status-list">
+                <div><dt>采访记录</dt><dd>38 轮</dd></div>
+                <div><dt>人生资料</dt><dd>67 / 67 项</dd></div>
+                <div><dt>长篇书稿</dt><dd>17 章 · 77,801 字</dd></div>
+                <div><dt>图片 / 视频</dt><dd>8 张 / 6 段</dd></div>
+              </dl>
+            </article>
+            <article class="wb-panel">
+              <span class="eyebrow">能力配置</span>
+              <h3>教学演示链路</h3>
+              <dl class="status-list">
+                <div><dt>人物与资料</dt><dd><b class="green">可查看</b></dd></div>
+                <div><dt>长篇写书结果</dt><dd><b class="green">已完成</b></dd></div>
+                <div><dt>剧本与分镜</dt><dd><b class="green">已保存</b></dd></div>
+                <div><dt>模型调用</dt><dd><b class="muted">本页不调用</b></dd></div>
+              </dl>
+            </article>
+            <article class="wb-panel warning-panel">
+              <span class="eyebrow">安全说明</span>
+              <h3>为什么后台是只读的？</h3>
+              <p>
+                公开链接可能被转发给任何学员。为了不泄露账号、API Key、真实家庭资料，
+                也不让访客误触付费生成，这里只开放示范数据浏览。
+              </p>
+              <a href="index.html">前往可交互的对外体验站 →</a>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="data.js?v=1ffcc2d"></script>
+    <script src="workbench.js?v=20261223a"></script>
+  </body>
+</html>

@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#123f38" />
+    <meta
+      name="description"
+      content="走进梁秋英的一生：体验 AI 采访、记忆档案、77,801 字回忆录、翻页成书与人物影像。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="《工牌上的名字》AI 回忆录体验站" />
+    <meta
+      property="og:description"
+      content="从一张旧工牌开始，看见普通人的一生如何被 AI 留成书与影像。"
+    />
+    <meta
+      property="og:url"
+      content="https://pinkmodai.github.io/qianmi-memory-demo/"
+    />
+    <meta
+      property="og:image"
+      content="https://pinkmodai.github.io/qianmi-memory-demo/assets/image-08.jpg"
+    />
+    <title>《工牌上的名字》｜钱米 AI 大师课 · 回忆录体验站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="read-progress" aria-hidden="true">
+      <span id="read-progress-bar"></span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">忆</span>
+        <span>
+          <strong>钱米 AI 精英大师班</strong>
+          <small>岁忆工坊 · 回忆录公开体验</small>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="主要章节">
+        <a href="#interview">采访</a>
+        <a href="#memory">记忆</a>
+        <a href="#book">写书</a>
+        <a href="#film">影像</a>
+        <a href="#workflow">全流程</a>
+      </nav>
+      <button class="share-button" id="share-button" type="button">
+        分享体验
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="eyebrow">公开体验版</span>
+            <span class="eyebrow soft">无需登录 · 课堂合成人物</span>
+          </div>
+          <h1>
+            <span class="hero-title-line">一个普通人的一生，</span><br />
+            <span class="hero-title-line">怎样被 AI 留成</span><br />
+            <em>书与影像</em>？
+          </h1>
+          <p class="hero-lead">
+            她叫梁秋英，做了半辈子缝纫机质量检验。工厂停产后，她把一盒没人认领的工牌留了二十八年。
+            现在，从回答第一句采访开始，陪她把一生慢慢讲完。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#interview">
+              开始体验 AI 采访
+              <span aria-hidden="true">→</span>
+            </a>
+            <button class="button ghost" id="hero-film-play" type="button">
+              先看 3 分钟全流程
+            </button>
+          </div>
+          <p class="hero-note">
+            本页人物、地点与经历均为课堂原创合成内容，不对应现实人物。
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-card">
+            <img
+              src="assets/image-08.jpg"
+              alt="课堂合成人物梁秋英与她的回忆录"
+              width="1100"
+              height="1400"
+              fetchpriority="high"
+            />
+            <div class="portrait-caption">
+              <span>课堂合成人物</span>
+              <strong>梁秋英 · 秋英阿姨</strong>
+              <small>1968 年生于青石县石桥镇</small>
+            </div>
+          </div>
+          <div class="floating-note note-one">
+            <span>38</span>
+            <small>轮完整访谈</small>
+          </div>
+          <div class="floating-note note-two">
+            <strong>77,801</strong>
+            <small>字长篇回忆录</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="impact-strip" aria-label="成果概览">
+        <div>
+          <strong data-count="38">38</strong>
+          <span>轮长篇访谈</span>
+        </div>
+        <div>
+          <strong data-count="67">67</strong>
+          <span>项人生资料</span>
+        </div>
+        <div>
+          <strong data-count="17">17</strong>
+          <span>章完整书稿</span>
+        </div>
+        <div>
+          <strong data-count="77801">77,801</strong>
+          <span>字回忆录</span>
+        </div>
+        <div>
+          <strong data-count="6">6</strong>
+          <span>段人物影像</span>
+        </div>
+      </section>
+
+      <section class="story-section person-section" id="person">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">从一个具体的人开始</span>
+            <h2>她不是名人，却有一生值得被认真记住</h2>
+          </div>
+          <p>
+            她听话音就能判断机器哪里不对；她记得每一笔钱，也记得谁在最难的时候帮过她。
+          </p>
+        </div>
+        <div class="person-layout">
+          <figure class="person-photo">
+            <img
+              src="assets/image-01.jpg"
+              alt="梁秋英站在维修桌旁"
+              loading="lazy"
+              width="900"
+              height="1200"
+            />
+            <figcaption>
+              <span>周三维修桌</span>
+              修好一个东西，就像替一段日子找回声音。
+            </figcaption>
+          </figure>
+          <div class="person-story">
+            <div class="quote-card">
+              <p>
+                “我以前总觉得，自己既没当过领导，也没上过报纸，有什么可写？后来才发现，普通人不是没有事，是没有一件一件说。”
+              </p>
+              <span>梁秋英 · 课堂合成人物</span>
+            </div>
+            <div class="facts-grid" id="person-facts"></div>
+            <div class="source-principle">
+              <span>01</span>
+              <div>
+                <strong>不是替她编故事，而是陪她把故事讲清楚</strong>
+                <p>
+                  每一个年份、人物和物件都来自采访原话；不确定的地方允许空着，不替讲述者拔高或补写。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="story-section interview-section" id="interview">
+        <div class="section-heading light">
+          <div>
+            <span class="eyebrow">02 · AI 采访顾问</span>
+            <h2>一次只问一件事，让回忆慢慢自己长出来</h2>
+          </div>
+          <p>
+            你可以在下面输入一句话，体验“用户回答 → AI 接住内容 → 继续追问”的过程。
+          </p>
+        </div>
+
+        <div class="interview-shell">
+          <div class="chat-card">
+            <div class="chat-topline">
+              <div class="advisor-avatar">忆</div>
+              <div>
+                <strong>AI 采访顾问</strong>
+                <small>课堂示范回放 · 不会上传或保存你的文字</small>
+              </div>
+              <span class="live-dot">体验中</span>
+            </div>
+            <div
+              class="chat-transcript"
+              id="interview-transcript"
+              aria-live="polite"
+            ></div>
+            <div class="typing-indicator" id="interview-typing" hidden>
+              <span></span><span></span><span></span>
+              AI 正在接住您的话……
+            </div>
+            <form class="chat-form" id="interview-form">
+              <label for="interview-input">用自己的话回答</label>
+              <textarea
+                id="interview-input"
+                rows="3"
+                maxlength="240"
+                placeholder="例如：那年我二十二岁，第一次拿到工牌……"
+              ></textarea>
+              <div class="chat-form-bottom">
+                <button class="suggestion-button" id="suggested-answer" type="button">
+                  填入示范回答
+                </button>
+                <button class="send-button" id="send-answer" type="submit">
+                  发送回答
+                  <span aria-hidden="true">↑</span>
+                </button>
+              </div>
+            </form>
+            <div class="interview-complete" id="interview-complete" hidden>
+              <strong>互动示范完成</strong>
+              <span>下面可以继续查看已经保存的完整 38 轮采访。</span>
+              <button type="button" id="restart-interview">重新体验</button>
+            </div>
+          </div>
+
+          <aside class="interview-aside">
+            <div class="aside-card warm">
+              <span class="eyebrow">为什么这样设计</span>
+              <h3>先接住，再追问</h3>
+              <ol>
+                <li>
+                  <strong>一次只问一个</strong>
+                  <span>不让 40～60 岁用户面对一整张长问卷。</span>
+                </li>
+                <li>
+                  <strong>从具体物件开始</strong>
+                  <span>从一张工牌，比从“请介绍您的一生”更容易开口。</span>
+                </li>
+                <li>
+                  <strong>允许说不知道</strong>
+                  <span>记不清、不想说、暂时跳过，都不会中断采访。</span>
+                </li>
+              </ol>
+            </div>
+            <div class="aside-card">
+              <span class="eyebrow">已保存的完整内容</span>
+              <strong class="big-number">38</strong>
+              <p>轮真实长篇问答，覆盖姓名、家庭、求学、工作、婚姻、下岗、母女、社区与未竟心愿。</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="archive-heading">
+          <div>
+            <span class="eyebrow">完整采访记录</span>
+            <h3>从“我的一生没什么可写”到讲完三十八件事</h3>
+          </div>
+          <div class="archive-filter" role="group" aria-label="采访筛选">
+            <button class="active" type="button" data-interview-filter="all">
+              全部 38 轮
+            </button>
+            <button type="button" data-interview-filter="early">少年与家</button>
+            <button type="button" data-interview-filter="work">工作与转折</button>
+            <button type="button" data-interview-filter="family">家庭与女儿</button>
+            <button type="button" data-interview-filter="now">今天与心愿</button>
+          </div>
+        </div>
+        <div class="full-interview-list" id="full-interview-list"></div>
+      </section>
+
+      <section class="story-section memory-section" id="memory">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">03 · 记忆档案</span>
+            <h2>把散落的讲述，连成一张看得懂的人生地图</h2>
+          </div>
+          <p>
+            人物、地点、组织、物件和事件不再藏在一堆文字里。点一个人物，可以看见他和她之间的关系。
+          </p>
+        </div>
+
+        <div class="memory-layout">
+          <div class="graph-card">
+            <div class="graph-toolbar">
+              <div>
+                <span class="eyebrow">人物关系脑图</span>
+                <strong>点一点每个人物</strong>
+              </div>
+              <div class="graph-legend">
+                <span><i class="person"></i>人物</span>
+                <span><i class="place"></i>组织 / 地点</span>
+                <span><i class="event"></i>事件 / 物件</span>
+              </div>
+            </div>
+            <div class="relation-map" id="relation-map">
+              <svg viewBox="0 0 100 100" aria-hidden="true"></svg>
+            </div>
+            <div class="memory-detail" id="memory-detail" aria-live="polite"></div>
+          </div>
+
+          <div class="memory-side">
+            <article class="memory-profile-card">
+              <img
+                src="assets/image-04.jpg"
+                alt="梁秋英抱着旧铁盒"
+                loading="lazy"
+                width="900"
+                height="1200"
+              />
+              <div>
+                <span class="eyebrow">人物小传</span>
+                <h3>秋英阿姨</h3>
+                <p id="person-summary"></p>
+              </div>
+            </article>
+            <div class="memory-counts">
+              <span><strong>80+</strong>条采访记忆</span>
+              <span><strong>19</strong>个关系节点</span>
+              <span><strong>30</strong>个人生事件</span>
+              <span><strong>14</strong>份回忆文件</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-heading">
+          <span class="eyebrow">人生时间线</span>
+          <h3>每一段人生，都有它的来处和去向</h3>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <section class="story-section book-section" id="book">
+        <div class="book-intro">
+          <div>
+            <span class="eyebrow">04 · 写书</span>
+            <h2>不是几段摘要，<br />是一整本可以慢慢读的书</h2>
+            <p>
+              从采访回答和确认过的人生资料出发，写成 17 章、77,801 字的长篇回忆录。
+              保留原话，也保留一个普通人讲话时特有的停顿和绕弯。
+            </p>
+            <div class="book-stats">
+              <span><strong>17 / 17</strong>章已成稿</span>
+              <span><strong>77,801</strong>字完整正文</span>
+              <span><strong>50,000+</strong>字验收目标</span>
+            </div>
+          </div>
+          <figure class="book-cover">
+            <img
+              src="assets/image-08.jpg"
+              alt="《工牌上的名字》封面概念"
+              loading="lazy"
+              width="900"
+              height="1200"
+            />
+            <figcaption>
+              <strong>《工牌上的名字》</strong>
+              <span>梁秋英 · 口述回忆录</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="book-reader">
+          <aside class="book-sidebar">
+            <div class="book-sidebar-heading">
+              <div>
+                <span class="eyebrow">章节目录</span>
+                <strong>17 章完整书稿</strong>
+              </div>
+              <div class="font-controls" role="group" aria-label="阅读字号">
+                <button type="button" id="font-small" aria-label="标准字号">A</button>
+                <button type="button" id="font-large" aria-label="大字模式">A+</button>
+              </div>
+            </div>
+            <label class="mobile-chapter-select" for="chapter-select">
+              选择章节
+            </label>
+            <select id="chapter-select" class="chapter-select"></select>
+            <div class="chapter-list" id="chapter-list"></div>
+            <a class="download-book" href="assets/book-manuscript.md" download>
+              下载完整 Markdown 书稿
+              <span aria-hidden="true">↓</span>
+            </a>
+          </aside>
+          <article class="book-page" id="book-page">
+            <header>
+              <span id="chapter-number">第 1 章</span>
+              <h3 id="chapter-title">名字、出生与讲述者</h3>
+              <p id="chapter-meta">完整正文 · 可直接阅读</p>
+            </header>
+            <div class="book-body" id="chapter-body"></div>
+          </article>
+        </div>
+
+        <div class="flipbook-feature">
+          <div class="flipbook-copy">
+            <span class="eyebrow">把文字变成一本书</span>
+            <h3>呼吸式翻页，让回忆录真的像一本书</h3>
+            <p>
+              封面、目录、章节分隔和正文都按照实体书版式呈现。每次翻页留一秒呼吸，
+              像一个人坐下来，慢慢翻看自己的过去。
+            </p>
+          </div>
+          <div class="flipbook-screen">
+            <video
+              src="assets/book-flip.mp4"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="metadata"
+              aria-label="《工牌上的名字》呼吸式翻页成书"
+            ></video>
+          </div>
+        </div>
+      </section>
+
+      <section class="story-section film-section" id="film">
+        <div class="section-heading light">
+          <div>
+            <span class="eyebrow">05 · 回忆录影像</span>
+            <h2>文字负责记住，影像负责让人再看见一次</h2>
+          </div>
+          <p>
+            六段画面，每段只讲一个动作或一件旧物。没有煽情，只有工牌、机器、手和名字。
+          </p>
+        </div>
+        <div class="film-grid" id="film-grid"></div>
+
+        <div class="source-chain">
+          <span class="eyebrow">为什么每一个画面都有依据</span>
+          <h3>从一句采访原话，到一帧可以看见的回忆</h3>
+          <ol>
+            <li><span>01</span><strong>采访原话</strong><small>她本人怎么说</small></li>
+            <li><span>02</span><strong>人生资料</strong><small>人物、地点、物件</small></li>
+            <li><span>03</span><strong>书稿章节</strong><small>事实与情感沉淀</small></li>
+            <li><span>04</span><strong>剧本改编</strong><small>一生提炼成故事</small></li>
+            <li><span>05</span><strong>分镜镜头</strong><small>动作、景别、时长</small></li>
+            <li><span>06</span><strong>参考素材</strong><small>人物与环境统一</small></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="story-section storyboard-section" id="storyboard">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">06 · 剧本与分镜</span>
+            <h2>不是“让 AI 随便画”，而是把每个镜头讲清楚</h2>
+          </div>
+          <p>
+            展开每一场，可以看到画面叙述、旁白字幕和真正交给视频模型的完整提示词。
+          </p>
+        </div>
+        <div class="storyboard-list" id="storyboard-list"></div>
+      </section>
+
+      <section class="workflow-section" id="workflow">
+        <div class="workflow-copy">
+          <span class="eyebrow light">07 · 全流程实操</span>
+          <h2>从输入姓名，到书、分镜与影像</h2>
+          <p>
+            这段 3 分 37 秒的完整录屏来自岁忆工坊真实 Web 界面，
+            展示逐轮采访、资料展开、记忆档案、长篇书稿、翻页成书、保存视频和六场分镜。
+          </p>
+          <ul>
+            <li>四轮真实输入与 AI 追问</li>
+            <li>38 轮长访谈回档与 67 项资料</li>
+            <li>17 章 77,801 字书稿与翻页成书</li>
+            <li>六段已有影像与六场剧本分镜</li>
+          </ul>
+        </div>
+        <div class="workflow-video-card">
+          <video
+            id="workflow-video"
+            controls
+            playsinline
+            preload="metadata"
+            poster="assets/image-03.jpg"
+          >
+            <source src="assets/workflow-final.mp4" type="video/mp4" />
+          </video>
+          <span>点击播放完整演示</span>
+        </div>
+      </section>
+
+      <section class="closing-section">
+        <span class="eyebrow">每个普通人的一生，都值得留下</span>
+        <h2>你认识的人里，<br />是不是也有一盒舍不得扔的旧物？</h2>
+        <p>
+          从一件旧物、一个人名、一个下午开始，陪他把一生慢慢讲完。
+        </p>
+        <a class="button primary" href="#interview">
+          再体验一次 AI 采访
+          <span aria-hidden="true">↑</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>钱米 AI 精英大师班 · 岁忆工坊</strong>
+        <span>AI 口述史、回忆录写书与人物影像体验站</span>
+      </div>
+      <p>
+        声明：梁秋英、青石县、红星缝纫机厂及全部人物、地点和事件均为课堂原创合成内容，
+        不对应现实人物或真实新闻。本站为公开体验快照，不包含账号后台或任何 API Key。
+      </p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

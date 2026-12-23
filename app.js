@@ -285,7 +285,7 @@
             controls
             playsinline
             preload="none"
-            poster="${scene.poster}"
+            data-poster="${scene.poster}"
             aria-label="第 ${scene.number} 段：${escapeHtml(scene.title)}"
           >
             <source src="${scene.video}" type="video/mp4" />
@@ -327,6 +327,27 @@
       `,
     )
     .join("");
+
+  // 视频封面只在接近视口时加载，避免微信首次打开同时下载全部图片。
+  const posterVideos = $$("video[data-poster]");
+  if ("IntersectionObserver" in window) {
+    const posterObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const video = entry.target;
+          video.poster = video.dataset.poster || "";
+          observer.unobserve(video);
+        });
+      },
+      { rootMargin: "320px 0px" },
+    );
+    posterVideos.forEach((video) => posterObserver.observe(video));
+  } else {
+    posterVideos.forEach((video) => {
+      video.poster = video.dataset.poster || "";
+    });
+  }
 
   // 主视觉与导航
   $("#hero-film-play").addEventListener("click", () => {

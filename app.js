@@ -240,7 +240,7 @@
     )
     .join("");
 
-  const renderChapter = (index) => {
+  const renderChapter = (index, shouldScroll = true) => {
     currentChapter = index;
     const chapter = data.chapters[index];
     if (!chapter) return;
@@ -254,7 +254,9 @@
       button.classList.toggle("active", Number(button.dataset.chapter) === index),
     );
     chapterSelect.value = String(index);
-    $(".book-page").scrollIntoView({ behavior: "smooth", block: "start" });
+    if (shouldScroll) {
+      $(".book-page").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   };
   $$(".chapter-item", chapterList).forEach((button) =>
     button.addEventListener("click", () =>
@@ -264,7 +266,7 @@
   chapterSelect.addEventListener("change", () =>
     renderChapter(Number(chapterSelect.value)),
   );
-  renderChapter(0);
+  renderChapter(0, false);
 
   $$(".font-controls button").forEach((button) => {
     button.addEventListener("click", () => {

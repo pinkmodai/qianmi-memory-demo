@@ -284,7 +284,7 @@
           <video
             controls
             playsinline
-            preload="metadata"
+            preload="none"
             poster="${scene.poster}"
             aria-label="第 ${scene.number} 段：${escapeHtml(scene.title)}"
           >
